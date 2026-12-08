@@ -32,9 +32,9 @@ export default function Tournaments() {
 
   const navLinks = [
     { name: 'Home', href: '/' },
-    { name: "FALL 2026", dropdown: [
-      { name: 'Registration', href: 'https://soccer.sincsports.com/register/start.aspx?tid=PACRSL&tab=2&sub=0' },
-      { name: 'Fall Schedule', href: 'https://soccer.sincsports.com/schedule.aspx?tid=PACRSL&tab=3&sub=0', highlight: true },
+    { name: "SPRING 2027", dropdown: [
+      { name: 'SPRING 2027 REGISTRATION', href: 'https://soccer.sincsports.com/register/start.aspx?tid=DSPCH&tab=2&sub=0', highlight: true },
+      { name: 'Spring League Info', href: '/spring-league' },
     ]},
     { name: 'Events', href: '/#events', dropdown: [
       { name: 'Spring League 2027', href: 'https://soccer.sincsports.com/register/start.aspx?tid=DSPCH&tab=2&sub=0' },
@@ -84,13 +84,13 @@ export default function Tournaments() {
         </Link>
 
         {/* Desktop Menu */}
-        <ul className="hidden lg:flex items-center gap-8 list-none">
+        <ul className="hidden lg:flex items-center gap-3 xl:gap-6 list-none">
           {navLinks.map((link) => (
             <li key={link.name} className="relative group py-2">
               {link.href && (link.href.startsWith('http') || link.href.includes('#')) ? (
                  <a 
                    href={link.href} 
-                   className="text-gray-300 no-underline font-bold text-[0.9rem] uppercase transition-colors hover:text-[#C8102E] relative block"
+                   className="text-gray-300 no-underline font-bold text-[0.78rem] xl:text-[0.85rem] uppercase transition-colors hover:text-[#C8102E] relative block whitespace-nowrap"
                  >
                    {link.name}
                    {link.dropdown && <ChevronDown size={14} className="inline ml-1" />}
@@ -99,14 +99,14 @@ export default function Tournaments() {
               ) : link.href ? (
                 <Link 
                   to={link.href} 
-                  className="text-gray-300 no-underline font-bold text-[0.9rem] uppercase transition-colors hover:text-[#C8102E] relative block"
+                  className="text-gray-300 no-underline font-bold text-[0.78rem] xl:text-[0.85rem] uppercase transition-colors hover:text-[#C8102E] relative block whitespace-nowrap"
                 >
                   {link.name}
                   {link.dropdown && <ChevronDown size={14} className="inline ml-1" />}
                   <span className="absolute -bottom-1 left-0 w-0 h-0.5 bg-[#C8102E] transition-all duration-300 group-hover:w-full" />
                 </Link>
               ) : (
-                <button className="text-gray-300 no-underline font-bold text-[0.9rem] uppercase transition-colors hover:text-[#C8102E] relative block cursor-default">
+                <button className="text-gray-300 no-underline font-bold text-[0.78rem] xl:text-[0.85rem] uppercase transition-colors hover:text-[#C8102E] relative block cursor-default whitespace-nowrap">
                   {link.name}
                   {link.dropdown && <ChevronDown size={14} className="inline ml-1" />}
                   <span className="absolute -bottom-1 left-0 w-0 h-0.5 bg-[#C8102E] transition-all duration-300 group-hover:w-full" />
@@ -153,8 +153,8 @@ export default function Tournaments() {
             </li>
           ))}
           <li>
-            <a href="https://soccer.sincsports.com/schedule.aspx?tid=PACRSL&tab=3&sub=0" target="_blank" rel="noreferrer" className="bg-[#C8102E] text-white px-5 py-2 rounded-md font-bold text-[0.85rem] uppercase hover:bg-[#a00c24] transition-all">
-              Fall Schedule
+            <a href="https://soccer.sincsports.com/register/start.aspx?tid=DSPCH&tab=2&sub=0" target="_blank" rel="noreferrer" className="bg-[#C8102E] text-white px-3.5 xl:px-5 py-2 rounded-md font-bold text-[0.78rem] xl:text-[0.85rem] uppercase hover:bg-[#a00c24] transition-all whitespace-nowrap">
+              SPRING 2027 REGISTRATION
             </a>
           </li>
         </ul>
@@ -180,6 +180,17 @@ export default function Tournaments() {
             transition={{ type: 'spring', damping: 25, stiffness: 200 }}
             className="fixed inset-0 bg-[#050505] z-[1001] flex flex-col pt-32 px-5 pb-20 items-center overflow-y-auto"
           >
+            <div className="w-full max-w-sm mb-6 pb-5 border-b border-white/10 text-center">
+              <a
+                href="https://soccer.sincsports.com/register/start.aspx?tid=DSPCH&tab=2&sub=0"
+                target="_blank"
+                rel="noreferrer"
+                onClick={() => setIsMobileMenuOpen(false)}
+                className="block w-full bg-[#C8102E] text-white py-3.5 px-6 rounded-md font-black text-base uppercase tracking-wide shadow-md hover:bg-[#a00c24] transition-all"
+              >
+                SPRING 2027 REGISTRATION
+              </a>
+            </div>
             {navLinks.map((link) => (
               <div key={link.name} className="w-full max-w-sm mb-5 pb-5 border-b border-white/10 text-center">
                 <span className="text-[#C8102E] font-black uppercase text-lg mb-2 block">{link.name}</span>
@@ -271,7 +282,7 @@ export default function Tournaments() {
           </div>
 
           <a 
-            href="http://www.socalsoccertournaments.com" 
+            href="https://www.socalsoccertournaments.com" 
             target="_blank" 
             rel="noreferrer"
             className="group relative inline-flex items-center justify-center gap-3 bg-[#C8102E] text-white px-12 py-5 rounded font-black uppercase text-sm tracking-widest no-underline transition-all hover:bg-[#a00c24] hover:-translate-y-1 shadow-[0_5px_20px_rgba(0,0,0,0.5)] hover:shadow-[0_0_15px_rgba(200,16,46,0.4)] w-full max-w-[350px]"
@@ -295,7 +306,7 @@ export default function Tournaments() {
           />
           <div className="font-black text-xl mb-4 tracking-widest uppercase">PACIFIC REGIONAL SOCCER LEAGUE</div>
           <p className="text-xs text-gray-500 leading-relaxed max-w-md mx-auto">
-             ©2015-2026 by Pacific Regional Soccer League.<br />All Rights Reserved.
+             ©2015-{new Date().getFullYear()} by Pacific Regional Soccer League.<br />All Rights Reserved.
           </p>
       </footer>
 

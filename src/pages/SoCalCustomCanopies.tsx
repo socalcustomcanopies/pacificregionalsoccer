@@ -286,11 +286,11 @@ export default function SoCalCustomCanopies() {
   const navLinks = [
     { name: 'Home', href: '/', icon: LayoutGrid },
     {
-      name: 'FALL 2026',
+      name: 'SPRING 2027',
       icon: Calendar,
       dropdown: [
-        { name: 'Registration', href: 'https://soccer.sincsports.com/register/start.aspx?tid=PACRSL&tab=2&sub=0' },
-        { name: 'Fall Schedule', href: 'https://soccer.sincsports.com/schedule.aspx?tid=PACRSL&tab=3&sub=0', highlight: true }
+        { name: 'SPRING 2027 REGISTRATION', href: 'https://soccer.sincsports.com/register/start.aspx?tid=DSPCH&tab=2&sub=0', highlight: true },
+        { name: 'Spring League Info', href: '/spring-league' }
       ]
     },
     {
@@ -507,13 +507,13 @@ export default function SoCalCustomCanopies() {
         </Link>
 
         {/* Desktop Menu */}
-        <ul className="hidden lg:flex items-center gap-8 list-none">
+        <ul className="hidden lg:flex items-center gap-3 xl:gap-6 list-none">
           {navLinks.map((link) => (
             <li key={link.name} className="relative group py-2">
               {link.href && (link.href.startsWith('http') || link.href.includes('#')) ? (
                 <a
                   href={link.href}
-                  className="text-[#555] no-underline font-bold text-[0.9rem] uppercase transition-colors hover:text-[#C8102E] relative block"
+                  className="text-[#555] no-underline font-bold text-[0.78rem] xl:text-[0.85rem] uppercase transition-colors hover:text-[#C8102E] relative block whitespace-nowrap"
                 >
                   {link.name}
                   {link.dropdown && <ChevronDown size={14} className="inline ml-1" />}
@@ -522,14 +522,14 @@ export default function SoCalCustomCanopies() {
               ) : link.href ? (
                 <Link
                   to={link.href}
-                  className="text-[#555] no-underline font-bold text-[0.9rem] uppercase transition-colors hover:text-[#C8102E] relative block"
+                  className="text-[#555] no-underline font-bold text-[0.78rem] xl:text-[0.85rem] uppercase transition-colors hover:text-[#C8102E] relative block whitespace-nowrap"
                 >
                   {link.name}
                   {link.dropdown && <ChevronDown size={14} className="inline ml-1" />}
                   <span className="absolute -bottom-1 left-0 w-0 h-0.5 bg-[#C8102E] transition-all duration-300 group-hover:w-full" />
                 </Link>
               ) : (
-                <button className="text-[#555] no-underline font-bold text-[0.9rem] uppercase transition-colors hover:text-[#C8102E] relative block cursor-default">
+                <button className="text-[#555] no-underline font-bold text-[0.78rem] xl:text-[0.85rem] uppercase transition-colors hover:text-[#C8102E] relative block cursor-default whitespace-nowrap">
                   {link.name}
                   {link.dropdown && <ChevronDown size={14} className="inline ml-1" />}
                   <span className="absolute -bottom-1 left-0 w-0 h-0.5 bg-[#C8102E] transition-all duration-300 group-hover:w-full" />
@@ -577,12 +577,12 @@ export default function SoCalCustomCanopies() {
           ))}
           <li>
             <a
-              href="https://soccer.sincsports.com/schedule.aspx?tid=PACRSL&tab=3&sub=0"
+              href="https://soccer.sincsports.com/register/start.aspx?tid=DSPCH&tab=2&sub=0"
               target="_blank"
               rel="noreferrer"
-              className="bg-[#C8102E] text-white px-5 py-2 rounded-md font-bold text-[0.85rem] uppercase hover:bg-[#a00c24] transition-all no-underline"
+              className="bg-[#C8102E] text-white px-3.5 xl:px-5 py-2 rounded-md font-bold text-[0.78rem] xl:text-[0.85rem] uppercase hover:bg-[#a00c24] transition-all no-underline whitespace-nowrap"
             >
-              Fall Schedule
+              SPRING 2027 REGISTRATION
             </a>
           </li>
         </ul>
@@ -609,6 +609,17 @@ export default function SoCalCustomCanopies() {
             transition={{ type: 'spring', damping: 25, stiffness: 200 }}
             className="fixed inset-0 bg-white z-[1001] flex flex-col pt-32 px-5 pb-20 items-center overflow-y-auto"
           >
+            <div className="w-full max-w-sm mb-6 pb-5 border-b border-black/5 text-center">
+              <a
+                href="https://soccer.sincsports.com/register/start.aspx?tid=DSPCH&tab=2&sub=0"
+                target="_blank"
+                rel="noreferrer"
+                onClick={() => setIsMobileMenuOpen(false)}
+                className="block w-full bg-[#C8102E] text-white py-3.5 px-6 rounded-md font-black text-base uppercase tracking-wide shadow-md hover:bg-[#a00c24] transition-all no-underline"
+              >
+                SPRING 2027 REGISTRATION
+              </a>
+            </div>
             {navLinks.map((link) => (
               <div key={link.name} className="w-full max-w-sm mb-5 pb-5 border-b border-black/5 text-center">
                 <span className="text-[#C8102E] font-black uppercase text-lg mb-2 block">{link.name}</span>
@@ -1695,7 +1706,7 @@ export default function SoCalCustomCanopies() {
           </a>
         </div>
         <p className="text-xs text-gray-500 leading-relaxed max-w-md mx-auto">
-          ©2015-2026 by Pacific Regional Soccer League.
+          ©2015-{new Date().getFullYear()} by Pacific Regional Soccer League.
           <br />
           All Rights Reserved.
         </p>

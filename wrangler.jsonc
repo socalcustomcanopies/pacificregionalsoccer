@@ -36,7 +36,10 @@
           "binding": "QUOTE_UPLOADS_BUCKET",
           "bucket_name": "prsl-quote-uploads-staging"
         }
-      ]
+      ],
+      "triggers": {
+        "crons": ["0 9 * * *"]
+      }
     },
     "production": {
       "name": "pacificregionalsoccer",
@@ -50,7 +53,10 @@
           "binding": "QUOTE_UPLOADS_BUCKET",
           "bucket_name": "prsl-quote-uploads"
         }
-      ]
+      ],
+      "triggers": {
+        "crons": ["0 9 * * *"]
+      }
     }
   }
 }
