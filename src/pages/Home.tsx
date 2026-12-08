@@ -141,7 +141,7 @@ export default function Home() {
         </Link>
 
         {/* Desktop Menu */}
-        <ul className="hidden lg:flex items-center gap-8 list-none">
+        <ul className="hidden lg:flex items-center gap-5 xl:gap-8 list-none">
           {navLinks.map((link) => (
             <li key={link.name} className="relative group py-2">
               {link.href && (link.href.startsWith('http') || link.href.includes('#')) ? (
@@ -210,8 +210,8 @@ export default function Home() {
             </li>
           ))}
           <li>
-            <a href="https://soccer.sincsports.com/schedule.aspx?tid=PACRSL&tab=3&sub=0" target="_blank" rel="noreferrer" className="bg-[#C8102E] text-white px-5 py-2 rounded-md font-bold text-[0.85rem] uppercase hover:bg-[#a00c24] transition-all">
-              Fall Schedule
+            <a href="https://soccer.sincsports.com/register/start.aspx?tid=DSPCH&tab=2&sub=0" target="_blank" rel="noreferrer" className="bg-[#C8102E] text-white px-5 py-2 rounded-md font-bold text-[0.85rem] uppercase hover:bg-[#a00c24] transition-all whitespace-nowrap">
+              Spring League Registration
             </a>
           </li>
         </ul>
@@ -329,18 +329,18 @@ export default function Home() {
               <span className="inline-block lg:inline">Youth Soccer League</span>
             </p>
             
-            <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-8 max-w-lg">
+            <div className="flex flex-col sm:flex-row gap-4 mb-8">
               <a 
-                href="https://soccer.sincsports.com/schedule.aspx?tid=PACRSL&tab=3&sub=0" 
+                href="https://soccer.sincsports.com/register/start.aspx?tid=DSPCH&tab=2&sub=0" 
                 target="_blank" 
                 rel="noreferrer" 
-                className="btn-outline text-center py-3.5 font-bold"
+                className="btn-primary text-center py-3.5 px-6 font-bold whitespace-nowrap"
               >
-                Fall Schedule
+                Spring League Registration
               </a>
               <a 
                 href="#events" 
-                className="btn-outline text-center py-3.5 font-bold"
+                className="btn-outline text-center py-3.5 px-6 font-bold whitespace-nowrap"
               >
                 View Events
               </a>
