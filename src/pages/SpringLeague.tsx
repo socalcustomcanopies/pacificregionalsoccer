@@ -38,11 +38,16 @@ export default function SpringLeague() {
 
   const navLinks = [
     { name: 'Home', href: '/' },
+    { name: "WINTER 2027", dropdown: [
+      { name: 'Winter League Registration', href: 'https://soccer.sincsports.com/register/start.aspx?tid=WINTERSL1&tab=2&sub=0', highlight: true },
+      { name: 'Winter League Info', href: '/winter-league' },
+    ]},
     { name: "SPRING 2027", dropdown: [
       { name: 'SPRING 2027 REGISTRATION', href: 'https://soccer.sincsports.com/register/start.aspx?tid=DSPCH&tab=2&sub=0', highlight: true },
       { name: 'Spring League Info', href: '/spring-league' },
     ]},
     { name: 'Events', href: '/#events', dropdown: [
+      { name: 'Winter League 2027', href: 'https://soccer.sincsports.com/register/start.aspx?tid=WINTERSL1&tab=2&sub=0' },
       { name: 'Spring League 2027', href: 'https://soccer.sincsports.com/register/start.aspx?tid=DSPCH&tab=2&sub=0' },
       { name: 'Scrimmage Request', href: 'https://www.Socalsoccerscrimmages.com' },
       { name: 'Tournaments', href: '/tournaments' }

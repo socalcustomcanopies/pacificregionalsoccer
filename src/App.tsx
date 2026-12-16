@@ -8,6 +8,7 @@ import { BrowserRouter as Router, Routes, Route, useLocation } from 'react-route
 import Home from './pages/Home';
 import Rules from './pages/Rules';
 import SpringLeague from './pages/SpringLeague';
+import WinterLeague from './pages/WinterLeague';
 import Tournaments from './pages/Tournaments';
 import AgeMatrix from './pages/AgeMatrix';
 import Success from './pages/Success';
@@ -41,6 +42,8 @@ export default function App() {
       <Routes>
         <Route path="/" element={<Home />} />
         <Route path="/rules" element={<Rules />} />
+        <Route path="/winter-league" element={<WinterLeague />} />
+        <Route path="/winter-2027" element={<WinterLeague />} />
         <Route path="/spring-league" element={<SpringLeague />} />
         <Route path="/spring-2026" element={<SpringLeague />} />
         <Route path="/tournaments" element={<Tournaments />} />

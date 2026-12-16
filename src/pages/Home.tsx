@@ -84,11 +84,16 @@ export default function Home() {
 
   const navLinks = [
     { name: 'Home', href: '/', icon: LayoutGrid },
+    { name: "WINTER 2027", icon: Calendar, dropdown: [
+      { name: 'Winter League Registration', href: 'https://soccer.sincsports.com/register/start.aspx?tid=WINTERSL1&tab=2&sub=0', highlight: true },
+      { name: 'Winter League Info', href: '/winter-league' },
+    ]},
     { name: "SPRING 2027", icon: Calendar, dropdown: [
       { name: 'SPRING 2027 REGISTRATION', href: 'https://soccer.sincsports.com/register/start.aspx?tid=DSPCH&tab=2&sub=0', highlight: true },
       { name: 'Spring League Info', href: '/spring-league' },
     ]},
     { name: 'Events', href: '/#events', icon: Calendar, dropdown: [
+      { name: 'Winter League 2027', href: 'https://soccer.sincsports.com/register/start.aspx?tid=WINTERSL1&tab=2&sub=0' },
       { name: 'Spring League 2027', href: 'https://soccer.sincsports.com/register/start.aspx?tid=DSPCH&tab=2&sub=0' },
       { name: 'Scrimmage Request', href: 'https://www.Socalsoccerscrimmages.com' },
       { name: 'Tournaments', href: '/tournaments' }
@@ -340,15 +345,25 @@ export default function Home() {
               <span className="inline-block lg:inline">Youth Soccer League</span>
             </p>
             
-            <div className="flex flex-col sm:flex-row gap-4 mb-8">
-              <a 
-                href="https://soccer.sincsports.com/register/start.aspx?tid=DSPCH&tab=2&sub=0" 
-                target="_blank" 
-                rel="noreferrer" 
-                className="btn-primary text-center py-3.5 px-6 font-bold whitespace-nowrap"
-              >
-                SPRING 2027 REGISTRATION
-              </a>
+            <div className="flex flex-col sm:flex-row sm:items-end gap-4 mb-8">
+              <div className="flex flex-col gap-3">
+                <a 
+                  href="https://soccer.sincsports.com/register/start.aspx?tid=WINTERSL1&tab=2&sub=0" 
+                  target="_blank" 
+                  rel="noreferrer" 
+                  className="btn-primary text-center py-3.5 px-6 font-bold whitespace-nowrap"
+                >
+                  WINTER 2027 REGISTRATION
+                </a>
+                <a 
+                  href="https://soccer.sincsports.com/register/start.aspx?tid=DSPCH&tab=2&sub=0" 
+                  target="_blank" 
+                  rel="noreferrer" 
+                  className="btn-primary text-center py-3.5 px-6 font-bold whitespace-nowrap"
+                >
+                  SPRING 2027 REGISTRATION
+                </a>
+              </div>
               <a 
                 href="#events" 
                 className="btn-outline text-center py-3.5 px-6 font-bold whitespace-nowrap"
@@ -464,7 +479,32 @@ export default function Home() {
           <div className="w-16 h-1 bg-[#C8102E] mx-auto rounded-full" />
         </div>
 
-        <div className="max-w-xl mx-auto">
+        <div className="max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-8">
+           {/* Winter */}
+           <motion.div 
+             id="winter-event"
+             variants={revealVariants}
+             initial="hidden"
+             whileInView="visible"
+             viewport={{ once: true }}
+             className="glass-panel p-8 text-center bg-white flex flex-col items-center gap-6 h-full"
+           >
+              <div className="w-full flex-1 flex flex-col">
+                <div className="min-h-[120px] flex flex-col justify-center">
+                  <h3 className="text-[#C8102E] text-3xl font-black mb-2 uppercase">Winter League 2027</h3>
+                  <p className="font-bold text-lg text-[#111] mb-6">Now Accepting Registration.</p>
+                </div>
+                <div className="flex-1 flex items-center justify-center">
+                  <a href="https://soccer.sincsports.com/register/start.aspx?tid=WINTERSL1&tab=2&sub=0" target="_blank" rel="noreferrer" className="block transform transition-transform hover:scale-[1.02] mb-6">
+                    <img src="https://images.pacificregionalsoccer.com/IMG_2314.PNG" alt="Winter League 2027" className="rounded-lg shadow-md max-w-full h-auto mx-auto" />
+                  </a>
+                </div>
+              </div>
+              <a href="https://soccer.sincsports.com/register/start.aspx?tid=WINTERSL1&tab=2&sub=0" target="_blank" rel="noreferrer" className="btn-primary bg-gradient-to-br from-red-600 to-red-800 shadow-red-200/50 btn-pulse-fall w-fit">
+                WINTER 2027 REGISTRATION
+              </a>
+           </motion.div>
+
            {/* Spring */}
            <motion.div 
              id="spring-event"
