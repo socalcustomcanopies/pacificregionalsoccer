@@ -163,11 +163,6 @@ export default function SpringLeague() {
               )}
             </li>
           ))}
-          <li>
-            <a href="https://soccer.sincsports.com/register/start.aspx?tid=DSPCH&tab=2&sub=0" target="_blank" rel="noreferrer" className="bg-[#C8102E] text-white px-3.5 xl:px-5 py-2 rounded-md font-bold text-[0.78rem] xl:text-[0.85rem] uppercase hover:bg-[#a00c24] transition-all whitespace-nowrap">
-              SPRING 2027 REGISTRATION
-            </a>
-          </li>
         </ul>
 
         {/* Hamburger */}
@@ -191,17 +186,6 @@ export default function SpringLeague() {
             transition={{ type: 'spring', damping: 25, stiffness: 200 }}
             className="fixed inset-0 bg-[#050505] z-[1001] flex flex-col pt-32 px-5 pb-20 items-center overflow-y-auto"
           >
-            <div className="w-full max-w-sm mb-6 pb-5 border-b border-white/10 text-center">
-              <a
-                href="https://soccer.sincsports.com/register/start.aspx?tid=DSPCH&tab=2&sub=0"
-                target="_blank"
-                rel="noreferrer"
-                onClick={() => setIsMobileMenuOpen(false)}
-                className="block w-full bg-[#C8102E] text-white py-3.5 px-6 rounded-md font-black text-base uppercase tracking-wide shadow-md hover:bg-[#a00c24] transition-all"
-              >
-                SPRING 2027 REGISTRATION
-              </a>
-            </div>
             {navLinks.map((link) => (
               <div key={link.name} className="w-full max-w-sm mb-5 pb-5 border-b border-white/10 text-center">
                 <span className="text-[#C8102E] font-black uppercase text-lg mb-2 block">{link.name}</span>
